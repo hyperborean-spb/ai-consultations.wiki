@@ -107,7 +107,8 @@ Do you have experience with Project Loom (Virtual Threads) yet, or have you most
 
 
 
-**I have mostly worked with the classic Thread Pool stack. Though as far as I know when switching to Java 21 and virtual threads the API for threads remained practically the same except for few configuration properties.**
+> I have mostly worked with the classic Thread Pool stack. Though as far as I know when switching to Java 21 and virtual threads the API for threads remained practically the same except for few configuration properties.
+
 
 You are correct that the API is nearly identical—and that’s by design. You can literally swap Executors.newFixedThreadPool() for Executors.newVirtualThreadPerTaskExecutor() and your code will run.
 However, for a Middle+ interview, the "trap" is assuming that because the API is the same, the architecture and best practices are the same. In a high-level international interview, they will test if you understand the fundamental shift in how we handle concurrency.
